@@ -3,7 +3,7 @@
 
 package:
   name: r-captioner
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 72f92d757a47bae883cc95eb60a115c141aaf5eddcc15bc8068ea0faea15e775
 
 build:
-  number: 1008
+  number: 1009
   noarch: generic
   rpaths:
     - lib/R/lib/
